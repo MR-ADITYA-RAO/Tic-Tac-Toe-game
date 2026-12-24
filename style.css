@@ -1,0 +1,213 @@
+
+body{
+    background-color: #ffd95b;
+} 
+.parent{
+    border: 3px solid rgb(35, 4, 66);
+    height: 340px;
+    border-radius: 10%;
+    display: grid;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,1fr);
+    padding: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    box-shadow: 5px 5px 5px 2px #1f0440;
+    background-color: #fef8e6;
+}
+.big{
+    height: 250px;
+    width: 250px;
+    border: 2px solid #1f0440;
+    border-radius: 50%;
+    position: absolute;
+    right: -5%;
+    background-color: #48de9d;
+}
+.small{
+    height: 15px;
+    width: 15px;
+    border: 2px solid #1f0440;
+    border-radius: 50%;
+    position: absolute;
+    left: 30%;
+    top: 5%;
+    background-color: #48de9d;
+}
+.innerdiv{
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 3px;
+    border: 3px solid #1f0440;
+    border-radius: 15%;
+}
+.innerdiv i{
+    font-size: 80px;
+    color: none;
+}
+.header h2{
+    justify-self: center;
+    top: 30%;
+    display: flex;
+    font-family: 'bauhaus 93',sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    margin-left: 20px;
+    align-self: center;
+    justify-self: center;
+
+}
+#restartbtn{
+    border: 2px solid #1f0440;
+    height: 2rem;
+    width: 7rem;
+    border-radius: 15px;
+    font-size: 20px;
+    position:absolute;
+    bottom: 25%;
+    right: 50%;
+    transform: translate(40%,90%);
+    display:flex;
+    justify-content: space-between;
+    box-shadow: 2px 2px 2px 2px #1f0440;
+    background-color: #6731f0;
+}
+#restartbtn i{
+    font-size: 30px;
+    left: 5px;
+    margin-left: 5px;
+}
+label{
+    justify-self: center;
+    align-self: center;
+    margin-right: 5px;
+    color: #ffffff;
+}
+.header{
+    position: absolute;
+    display: flex;
+    left: 5%;
+    top:2rem;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    border: 1px solid #15042b;
+    height: 50px;
+    width: 50px;
+    border-radius: 20%;
+    border: 3px solid #1f0440;
+    margin: 0.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    box-shadow: 2px 2px 2px 2px #1f0440;
+    font-size: 35px;
+}
+.playerbox{
+    height: 100px;
+    width: 200px;
+    border: 2px solid #1f0440;
+    border-radius: 1rem;
+    box-shadow: 2px 2px 2px 2px #1f0440;
+    position: absolute;
+    padding: 5px;
+    display: flex;
+    font-family: 'bauhaus 93',sans-serif;
+    color: #0d011d;
+}
+#player1{
+    top: 35%;
+    left: 15%;
+    transform: rotate(-1deg) rotate(-1deg);
+    background-color: #f44548;
+}
+#player2{
+    right: 15%;
+    top: 30%;
+    transform: rotate(2deg) rotate(3deg);
+    background-color: #3668e8;
+}
+.box{
+    height: 60px;
+    width: 60px;
+    border:2px solid #1f0440;
+    align-self: center;
+    border-radius: 50%;
+    margin-left: 5px;
+    background-color: #fef8e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    font-size: 35px;
+}
+.drawbox{
+    height: 65px;
+    width: 200px;
+    border: 2px solid #1f0440;
+    position: absolute;
+    top: 55%;
+    left: 15%;
+    border-radius: 1rem;
+    box-shadow: 2px 2px 2px 2px #1f0440;
+    background-color: #fef8e6;
+    display: flex;
+    justify-content: space-between;
+}
+.drawbox h2{
+    align-self: center;
+    margin-left:10px;
+    font-family: 'bauhaus 93',sans-serif;
+}
+.drawbox h1{
+    margin-right: 10px;
+    align-self: center;
+    font-family: 'bauhaus 93',sans-serif;
+}
+.playerbox h3{
+    margin-left: 10px;
+}
+.playerbox h1{
+    margin-left: 10px;
+    font-family: 'bauhaus 93',sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    position: relative;
+    left: -35%;
+    top: 20%;
+}
+#x{
+    transform: rotate(5deg) rotate(5deg);
+    background-color: #f36466;
+}
+#o{
+    transform: rotate(-5deg) rotate(-5deg);
+    background-color: #3699e8;
+}
+.scorebox{
+    height: 200px;
+    width: 200px;
+    border: 2px solid #1f0440;
+    position: absolute;
+    right: 15%;
+    bottom: 20%;
+    border-radius: 1rem;
+    background-color: #fef8e6;
+}
+.fa-gamepad{
+ transition: 2 2s 3 2s; 
+}
+:hover.fa-gamepad{
+    /* color: #3668e8; */
+    transform: skew(30deg);
+    /* transform: translate(-5px, -5px); */
+    
+}
