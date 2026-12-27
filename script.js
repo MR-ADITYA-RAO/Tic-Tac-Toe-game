@@ -87,7 +87,7 @@ function main(){ // this is the main function it is called when any box clicked
     }
     if(box.querySelector("i")!==null){ // this condition stops double click and double icon in filled boxes
         this.classList.add("shake");
-        setTimeout(()=>{this.classList.remove("shake")}, 1000);
+        setTimeout(()=>{this.classList.remove("shake")}, 3006);
         return;
     }
     moves++;
